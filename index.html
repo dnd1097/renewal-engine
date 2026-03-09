@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSP Lite | Customer Success Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <div class="brand-mark">CS</div>
+        <div>
+          <p class="brand-kicker">CSP Lite</p>
+          <h1>Retention Ops</h1>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="nav-list">
+        <button class="nav-item active" data-route="dashboard" type="button">CS Manager Dashboard</button>
+        <button class="nav-item" data-route="portfolio" type="button">My Portfolio</button>
+        <button class="nav-item" data-route="renewals" type="button">Renewal Pipeline</button>
+        <button class="nav-item" data-route="risks" type="button">Risk Center</button>
+        <button class="nav-item" data-route="ctas" type="button">CTA Center</button>
+        <button class="nav-item" data-route="reports" type="button">Reports</button>
+        <button class="nav-item" data-route="admin" type="button">Admin</button>
+      </nav>
+
+      <section class="sidebar-card">
+        <p class="sidebar-label">Scope note</p>
+        <p class="sidebar-copy">Slack bot-initiated meeting scheduling is shown as a planned integration hook. In-app Google Calendar scheduling is modeled in the CTA workflow UI.</p>
+      </section>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Gainsight-style Customer Success Workspace</p>
+          <h2 id="page-title">CS Manager Dashboard</h2>
+        </div>
+        <div class="topbar-controls">
+          <label class="inline-field">Role
+            <select id="role-select">
+              <option value="CSM">CSM</option>
+              <option value="CS_MANAGER" selected>CS Manager</option>
+              <option value="READ_ONLY">Read Only</option>
+              <option value="ADMIN">Admin</option>
+            </select>
+          </label>
+          <label class="inline-field">CSM Scope
+            <select id="vertical-select">
+              <option value="ALL">All CSMs</option>
+              <option value="u_csm_1">Ari Chen</option>
+              <option value="u_csm_2">Mina Lopez</option>
+              <option value="u_csm_3">Theo Singh</option>
+              <option value="u_csm_4">Jules Martin</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <main class="content-grid">
+        <section class="main-pane">
+          <div id="view-root"></div>
+        </section>
+
+        <aside class="detail-pane" id="detail-pane" aria-live="polite"></aside>
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
